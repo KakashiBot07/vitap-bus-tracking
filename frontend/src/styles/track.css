@@ -1,0 +1,43 @@
+.track-grid{
+  display:grid;
+  grid-template-columns: 380px 1fr;
+  gap:12px;
+}
+
+.page-actions{
+  display:flex;
+  gap:10px;
+  align-items:center;
+}
+
+.kv{
+  display:flex;
+  flex-direction:column;
+  gap:10px;
+}
+.kv__row{
+  display:flex;
+  justify-content:space-between;
+  gap:12px;
+  padding:10px 10px;
+  border:1px dashed var(--border);
+  border-radius:12px;
+}
+.kv__k{font-weight:900; color:#334155}
+.kv__v{font-weight:800}
+
+.map-card{
+  padding:16px;
+}
+.map{
+  width:100%;
+  height:420px;
+  border:0;
+  border-radius:14px;
+}
+
+@media (max-width: 1000px){
+  .track-grid{grid-template-columns:1fr}
+  .map{height:380px}
+}
+

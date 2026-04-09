@@ -1,0 +1,69 @@
+.routes-grid{
+  display:grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap:12px;
+  margin-top:12px;
+}
+
+.route-card{
+  background:#fff;
+  border:1px solid var(--border);
+  border-radius:var(--radius);
+  box-shadow:var(--shadow);
+  padding:14px;
+}
+
+.route-card__top{
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:10px;
+}
+
+.route-code{
+  font-weight:900;
+  color:var(--vitap-blue);
+  background:#eff6ff;
+  border:1px solid #cfe3ff;
+  padding:6px 10px;
+  border-radius:12px;
+}
+
+.status{
+  font-weight:900;
+  font-size:12px;
+  padding:6px 10px;
+  border-radius:999px;
+  border:1px solid var(--border);
+}
+.status--ok{
+  background:#ecfdf5;
+  border-color:#bbf7d0;
+  color:#065f46;
+}
+.status--off{
+  background:#f1f5f9;
+  border-color:var(--border);
+  color:#475569;
+}
+
+.route-name{
+  margin-top:10px;
+  font-weight:900;
+  letter-spacing:-0.01em;
+}
+.route-meta{
+  margin-top:6px;
+  font-size:13px;
+}
+
+.route-actions{
+  margin-top:12px;
+  display:flex;
+  gap:10px;
+}
+
+@media (max-width: 900px){
+  .routes-grid{grid-template-columns:1fr}
+}
+

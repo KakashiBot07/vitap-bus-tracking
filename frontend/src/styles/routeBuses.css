@@ -1,0 +1,72 @@
+.buses-grid{
+  display:grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap:12px;
+}
+
+.bus-card{
+  text-decoration:none;
+  background:#fff;
+  border:1px solid var(--border);
+  border-radius:var(--radius);
+  box-shadow:var(--shadow);
+  padding:14px;
+  transition: transform .08s ease, box-shadow .08s ease;
+}
+.bus-card:hover{
+  transform: translateY(-1px);
+  box-shadow: 0 14px 40px rgba(15,23,42,0.10);
+}
+
+.bus-card__top{
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:10px;
+}
+
+.bus-number{
+  font-weight:950;
+  letter-spacing:-0.01em;
+}
+
+.bus-chip{
+  font-weight:900;
+  font-size:12px;
+  color:var(--vitap-blue);
+  background:#eff6ff;
+  border:1px solid #cfe3ff;
+  padding:6px 10px;
+  border-radius:999px;
+}
+
+.bus-meta{
+  margin-top:8px;
+  font-size:13px;
+}
+
+.bus-stats{
+  margin-top:12px;
+  display:grid;
+  grid-template-columns: 1fr 1fr;
+  gap:10px;
+}
+.bus-stat{
+  border:1px dashed var(--border);
+  border-radius:12px;
+  padding:10px;
+}
+.bus-stat__k{
+  font-size:12px;
+  color:#475569;
+  font-weight:900;
+}
+.bus-stat__v{
+  margin-top:6px;
+  font-weight:900;
+}
+
+@media (max-width: 900px){
+  .buses-grid{grid-template-columns:1fr}
+}
+

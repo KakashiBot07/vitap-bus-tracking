@@ -1,0 +1,27 @@
+.driver-grid{
+  display:grid;
+  grid-template-columns: 1fr 1fr;
+  gap:12px;
+}
+
+.driver-actions{
+  margin-top:14px;
+  display:flex;
+  gap:10px;
+}
+
+.pill--ok{
+  background:#ecfdf5;
+  border-color:#bbf7d0;
+  color:#065f46;
+}
+.pill--off{
+  background:#fff1f2;
+  border-color:#fecdd3;
+  color:#9f1239;
+}
+
+@media (max-width: 900px){
+  .driver-grid{grid-template-columns:1fr}
+}
+
